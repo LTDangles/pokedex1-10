@@ -1,0 +1,224 @@
+[
+  {
+    "id": 1,
+    "name": "Bulbasaur",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "dex_entry": "A Grass-type Pokémon commonly sighted around Lumiose.",
+    "spawn_rate": "Common (~12%)",
+    "evolution": "Bulbasaur → Ivysaur → Venusaur",
+    "spawn_locations": [
+      {
+        "name": "Prism Tower",
+        "chance": "30% (day)"
+      },
+      {
+        "name": "Boulevard",
+        "chance": "25% (dawn)"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Ivysaur",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "dex_entry": "A Grass-type Pokémon commonly sighted around Lumiose.",
+    "spawn_rate": "Rare (~2%)",
+    "evolution": "Bulbasaur → Ivysaur → Venusaur",
+    "spawn_locations": [
+      {
+        "name": "Lumiose Park",
+        "chance": "15% (night)"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Venusaur",
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "dex_entry": "A Grass-type Pokémon commonly sighted around Lumiose.",
+    "spawn_rate": "Very Rare (~0.5%)",
+    "evolution": "Bulbasaur → Ivysaur → Venusaur",
+    "spawn_locations": [
+      {
+        "name": "Greenway Plaza",
+        "chance": "5% (rare)"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Charmander",
+    "types": [
+      "Fire"
+    ],
+    "dex_entry": "A Fire-type Pokémon commonly sighted around Lumiose.",
+    "spawn_rate": "Common (~12%)",
+    "evolution": "Charmander → Charmeleon → Charizard",
+    "spawn_locations": [
+      {
+        "name": "Prism Tower",
+        "chance": "15% (night)"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Charmeleon",
+    "types": [
+      "Fire"
+    ],
+    "dex_entry": "A Fire-type Pokémon commonly sighted around Lumiose.",
+    "spawn_rate": "Uncommon (~6%)",
+    "evolution": "Charmander → Charmeleon → Charizard",
+    "spawn_locations": [
+      {
+        "name": "Rooftop Garden",
+        "chance": "10% (evening)"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Charizard",
+    "types": [
+      "Fire",
+      "Flying"
+    ],
+    "dex_entry": "A Fire-type Pokémon commonly sighted around Lumiose.",
+    "spawn_rate": "Very Rare (~0.5%)",
+    "evolution": "Charmander → Charmeleon → Charizard",
+    "spawn_locations": [
+      {
+        "name": "Observatory",
+        "chance": "5% (rare)"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Squirtle",
+    "types": [
+      "Water"
+    ],
+    "dex_entry": "A Water-type Pokémon commonly sighted around Lumiose.",
+    "spawn_rate": "Uncommon (~6%)",
+    "evolution": "Squirtle → Wartortle → Blastoise",
+    "spawn_locations": [
+      {
+        "name": "Fountain Plaza",
+        "chance": "30% (day)"
+      },
+      {
+        "name": "Riverwalk Canal",
+        "chance": "10% (evening)"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Wartortle",
+    "types": [
+      "Water"
+    ],
+    "dex_entry": "A Water-type Pokémon commonly sighted around Lumiose.",
+    "spawn_rate": "Uncommon (~6%)",
+    "evolution": "Squirtle → Wartortle → Blastoise",
+    "spawn_locations": [
+      {
+        "name": "Underground Canal",
+        "chance": "25% (dawn)"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Blastoise",
+    "types": [
+      "Water"
+    ],
+    "dex_entry": "A Water-type Pokémon commonly sighted around Lumiose.",
+    "spawn_rate": "Rare (~2%)",
+    "evolution": "Squirtle → Wartortle → Blastoise",
+    "spawn_locations": [
+      {
+        "name": "Canal Dock",
+        "chance": "5% (rare)"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Caterpie",
+    "types": [
+      "Bug"
+    ],
+    "dex_entry": "A Bug-type Pokémon commonly sighted around Lumiose.",
+    "spawn_rate": "Common (~12%)",
+    "evolution": "Caterpie → Metapod → Butterfree",
+    "spawn_locations": [
+      {
+        "name": "Greenway Plaza",
+        "chance": "25% (day)"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Metapod",
+    "types": [
+      "Bug"
+    ],
+    "dex_entry": "A Bug-type Pokémon commonly sighted around Lumiose.",
+    "spawn_rate": "Uncommon (~6%)",
+    "evolution": "Caterpie → Metapod → Butterfree",
+    "spawn_locations": [
+      {
+        "name": "Boulevard",
+        "chance": "10% (evening)"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Butterfree",
+    "types": [
+      "Bug",
+      "Flying"
+    ],
+    "dex_entry": "A Bug-type Pokémon commonly sighted around Lumiose.",
+    "spawn_rate": "Uncommon (~6%)",
+    "evolution": "Caterpie → Metapod → Butterfree",
+    "spawn_locations": [
+      {
+        "name": "Lumiose Gardens",
+        "chance": "15% (morning)"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Weedle",
+    "types": [
+      "Bug",
+      "Poison"
+    ],
+    "dex_entry": "A Bug-type Pokémon commonly sighted around Lumiose.",
+    "spawn_rate": "Common (~12%)",
+    "evolution": "Weedle → Kakuna → Beedrill",
+    "spawn_locations": [
+      {
+        "name": "Lumiose Park",
+        "chance": "20% (day)"
+      }
+    ]
+  }
+]
